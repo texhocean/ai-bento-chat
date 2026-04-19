@@ -1,0 +1,106 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 220 40% 98%;
+  --card: 0 0% 100%;
+  --text: 220 30% 14%;
+  --muted: 222 12% 46%;
+  --accent: 224 87% 52%;
+  --border: 220 24% 88%;
+  --font-sans-fallback: "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+.dark {
+  --surface: 223 31% 10%;
+  --card: 223 29% 14%;
+  --text: 210 20% 95%;
+  --muted: 214 14% 67%;
+  --accent: 224 87% 60%;
+  --border: 220 18% 24%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+svg.lucide {
+  stroke-width: 2.35;
+}
+
+html {
+  font-family: var(--font-sans), var(--font-sans-fallback);
+}
+
+body {
+  @apply min-h-screen bg-surface text-text antialiased;
+  font-family: var(--font-sans), var(--font-sans-fallback);
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(0, 90, 255, 0.08), transparent 38%),
+    radial-gradient(circle at 80% 0%, rgba(0, 40, 120, 0.08), transparent 34%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.4), transparent 40%);
+}
+
+button,
+input,
+textarea,
+select,
+option,
+pre,
+code {
+  font-family: inherit;
+}
+
+.dark body {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(0, 90, 255, 0.16), transparent 36%),
+    radial-gradient(circle at 80% 0%, rgba(0, 40, 120, 0.14), transparent 34%);
+}
+
+.markdown {
+  @apply space-y-3 text-[15px] leading-7;
+}
+
+.markdown p {
+  @apply whitespace-pre-wrap;
+}
+
+.markdown pre {
+  @apply overflow-x-auto rounded-2xl bg-black/80 p-4 text-white;
+}
+
+.markdown code {
+  @apply rounded bg-black/5 px-1.5 py-0.5 text-[13px] dark:bg-white/10;
+}
+
+.chat-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.chat-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.stream-status-mask::after {
+  content: '';
+  position: absolute;
+  inset: -20% -35%;
+  background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.38) 48%, transparent 76%);
+  animation: stream-status-sheen 1.9s linear infinite;
+  pointer-events: none;
+}
+
+.dark .stream-status-mask::after {
+  background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.18) 48%, transparent 76%);
+}
+
+@keyframes stream-status-sheen {
+  0% {
+    transform: translateX(-42%);
+  }
+  100% {
+    transform: translateX(42%);
+  }
+}

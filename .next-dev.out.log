@@ -1,0 +1,36 @@
+
+> ai-bento-chat@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.0.3
+   - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.4s (2070 modules)
+ GET / 200 in 9133ms
+ GET / 200 in 42ms
+ ○ Compiling /api/models ...
+ ✓ Compiled /api/models in 631ms (2069 modules)
+ GET / 200 in 147ms
+ POST /api/models 200 in 1848ms
+ POST /api/models 200 in 732ms
+ POST /api/models 200 in 1115ms
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 563ms (2057 modules)
+ POST /api/chat 200 in 2636ms
+ POST /api/chat 200 in 2754ms
+ POST /api/models 200 in 1150ms
+ ✓ Compiled in 913ms (2062 modules)
+ GET / 200 in 210ms
+ ✓ Compiled in 360ms (1029 modules)
+ GET / 200 in 29ms
+ GET / 200 in 327ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 862ms (2051 modules)
+ GET /_next/static/css/app/layout.css?v=1776533569460 404 in 994ms
+ GET /_next/static/chunks/app/page.js 404 in 379ms
+ GET /_next/static/chunks/main-app.js?v=1776533569460 404 in 384ms
+ GET /_next/static/chunks/webpack.js?v=1776533569460 404 in 974ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 384ms
